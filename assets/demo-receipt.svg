@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="LoopReceipt synthetic demo receipt">
+  <rect width="1200" height="675" fill="#0d1117"/>
+  <rect x="48" y="44" width="1104" height="587" rx="24" fill="#11161d" stroke="#30363d"/>
+  <text x="88" y="112" font-family="ui-monospace, Menlo, monospace" font-size="44" font-weight="700" fill="#e6edf3">🧾 LoopReceipt</text>
+  <rect x="760" y="72" width="352" height="52" rx="26" fill="#f85149"/>
+  <text x="936" y="106" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="24" font-weight="700" fill="#ffffff">SYNTHETIC DEMO</text>
+  <text x="88" y="156" font-family="ui-monospace, Menlo, monospace" font-size="22" fill="#9da7b3">Illustrative costs — not a real run, not a savings claim.</text>
+
+  <rect x="88" y="192" width="1024" height="118" rx="16" fill="rgba(248,81,73,0.10)" stroke="#f85149"/>
+  <text x="120" y="240" font-family="ui-monospace, Menlo, monospace" font-size="30" font-weight="700" fill="#ff7b72">⛔ Would have stopped at step 5</text>
+  <text x="120" y="282" font-family="ui-monospace, Menlo, monospace" font-size="22" fill="#e6edf3">repeated_call_loop — web_search, identical args, 4th time (policy allows 3)</text>
+
+  <g font-family="ui-monospace, Menlo, monospace">
+    <rect x="88" y="344" width="320" height="118" rx="16" fill="#0d1117" stroke="#30363d"/>
+    <text x="120" y="402" font-size="40" font-weight="700" fill="#e6edf3">11 steps</text>
+    <text x="120" y="436" font-size="20" fill="#9da7b3">in the demo log</text>
+    <rect x="440" y="344" width="320" height="118" rx="16" fill="#0d1117" stroke="#30363d"/>
+    <text x="472" y="402" font-size="40" font-weight="700" fill="#e6edf3">$1.8900</text>
+    <text x="472" y="436" font-size="20" fill="#9da7b3">recorded cost in log</text>
+    <rect x="792" y="344" width="320" height="118" rx="16" fill="#0d1117" stroke="#30363d"/>
+    <text x="824" y="402" font-size="40" font-weight="700" fill="#e6edf3">$1.1200</text>
+    <text x="824" y="436" font-size="20" fill="#9da7b3">recorded after trip point</text>
+  </g>
+
+  <g font-family="ui-monospace, Menlo, monospace" font-size="21" fill="#9da7b3">
+    <text x="88" y="522">1 plan $0.05 · 2–5 web_search $0.18 each · 6–10 same search again · 11 summarize $0.22</text>
+    <text x="88" y="566" fill="#e6edf3">Backtest a stop policy on your agent log. Local-first. No SDK, no API keys.</text>
+    <text x="88" y="604">Redaction is best-effort — review every receipt before sharing it.</text>
+  </g>
+</svg>

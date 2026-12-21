@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loopreceipt"
+version = "0.1.0"
+description = "Backtest stop policies on AI agent logs and get a redacted failure receipt."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+loopreceipt = "loopreceipt.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

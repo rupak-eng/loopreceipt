@@ -1,0 +1,162 @@
+{
+  "tool": "loopreceipt",
+  "version": "0.1.0",
+  "source": "synthetic demo log (illustrative costs, not a real run)",
+  "verdict": "Policy would have stopped this run at step 5 (repeated_call_loop): web_search was called with identical arguments 4 times (policy allows 3).",
+  "policy": {
+    "max_steps": 25,
+    "max_cost_usd": 2.0,
+    "max_repeated_calls": 3,
+    "max_consecutive_errors": 3,
+    "max_no_progress": 4,
+    "allow_repeat_tools": []
+  },
+  "trip": {
+    "step": 5,
+    "reason": "repeated_call_loop",
+    "detail": "web_search was called with identical arguments 4 times (policy allows 3).",
+    "cost_at_trip_usd": 0.77
+  },
+  "totals": {
+    "steps": 11,
+    "cost_usd": 1.89,
+    "tokens": 43800,
+    "cost_after_trip_usd": 1.12,
+    "steps_after_trip": 6
+  },
+  "events": [
+    {
+      "step": 1,
+      "tool": "plan",
+      "args": {
+        "goal": "compare vector databases"
+      },
+      "cost_usd": 0.05,
+      "tokens": 900,
+      "duration_ms": 800.0,
+      "status": "ok",
+      "observation": "Plan: search, read 3 sources, summarise."
+    },
+    {
+      "step": 2,
+      "tool": "web_search",
+      "args": {
+        "query": "best vector database for a small RAG app"
+      },
+      "cost_usd": 0.18,
+      "tokens": 4200,
+      "duration_ms": 2100.0,
+      "status": "ok",
+      "observation": "Same 10 results as before; no new sources."
+    },
+    {
+      "step": 3,
+      "tool": "web_search",
+      "args": {
+        "query": "best vector database for a small RAG app"
+      },
+      "cost_usd": 0.18,
+      "tokens": 4200,
+      "duration_ms": 2100.0,
+      "status": "ok",
+      "observation": "Same 10 results as before; no new sources."
+    },
+    {
+      "step": 4,
+      "tool": "web_search",
+      "args": {
+        "query": "best vector database for a small RAG app"
+      },
+      "cost_usd": 0.18,
+      "tokens": 4200,
+      "duration_ms": 2100.0,
+      "status": "ok",
+      "observation": "Same 10 results as before; no new sources."
+    },
+    {
+      "step": 5,
+      "tool": "web_search",
+      "args": {
+        "query": "best vector database for a small RAG app"
+      },
+      "cost_usd": 0.18,
+      "tokens": 4200,
+      "duration_ms": 2100.0,
+      "status": "ok",
+      "observation": "Same 10 results as before; no new sources."
+    },
+    {
+      "step": 6,
+      "tool": "web_search",
+      "args": {
+        "query": "best vector database for a small RAG app"
+      },
+      "cost_usd": 0.18,
+      "tokens": 4200,
+      "duration_ms": 2100.0,
+      "status": "ok",
+      "observation": "Same 10 results as before; no new sources."
+    },
+    {
+      "step": 7,
+      "tool": "web_search",
+      "args": {
+        "query": "best vector database for a small RAG app"
+      },
+      "cost_usd": 0.18,
+      "tokens": 4200,
+      "duration_ms": 2100.0,
+      "status": "ok",
+      "observation": "Same 10 results as before; no new sources."
+    },
+    {
+      "step": 8,
+      "tool": "web_search",
+      "args": {
+        "query": "best vector database for a small RAG app"
+      },
+      "cost_usd": 0.18,
+      "tokens": 4200,
+      "duration_ms": 2100.0,
+      "status": "ok",
+      "observation": "Same 10 results as before; no new sources."
+    },
+    {
+      "step": 9,
+      "tool": "web_search",
+      "args": {
+        "query": "best vector database for a small RAG app"
+      },
+      "cost_usd": 0.18,
+      "tokens": 4200,
+      "duration_ms": 2100.0,
+      "status": "ok",
+      "observation": "Same 10 results as before; no new sources."
+    },
+    {
+      "step": 10,
+      "tool": "web_search",
+      "args": {
+        "query": "best vector database for a small RAG app"
+      },
+      "cost_usd": 0.18,
+      "tokens": 4200,
+      "duration_ms": 2100.0,
+      "status": "ok",
+      "observation": "Same 10 results as before; no new sources."
+    },
+    {
+      "step": 11,
+      "tool": "summarize",
+      "args": {
+        "sources": 10
+      },
+      "cost_usd": 0.22,
+      "tokens": 5100,
+      "duration_ms": 3400.0,
+      "status": "ok",
+      "observation": "Summary written from repeated search results."
+    }
+  ],
+  "note": "Costs come from the supplied log. cost_after_trip_usd is the cost recorded after the trip point in that log; it is not a guaranteed saving."
+}

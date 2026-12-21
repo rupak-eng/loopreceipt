@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LoopReceipt — synthetic demo log (illustrative costs, not a real run)</title>
+<style>
+  body { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; margin: 2rem auto;
+         max-width: 880px; padding: 0 1rem; background: #0d1117; color: #e6edf3; }
+  h1 { font-size: 1.6rem; } .sub { color: #9da7b3; }
+  .cards { display: flex; gap: 1rem; flex-wrap: wrap; margin: 1.5rem 0; }
+  .card { border: 1px solid #30363d; border-radius: 12px; padding: 1rem 1.25rem; }
+  .card b { display: block; font-size: 1.4rem; }
+  .trip-card { border: 1px solid #f85149; border-radius: 12px; padding: 1rem 1.25rem;
+                background: rgba(248,81,73,.08); margin: 1.5rem 0; }
+  .row { display: grid; grid-template-columns: 3rem 9rem 10rem 6rem 1fr; gap: .75rem;
+          align-items: center; padding: .45rem .6rem; border-radius: 8px; }
+  .row.trip { background: rgba(248,81,73,.16); outline: 1px solid #f85149; }
+  .row.after { opacity: .45; }
+  .bar { background: #21262d; height: .7rem; border-radius: 999px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: #58a6ff; }
+  .args { color: #9da7b3; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  footer { color: #9da7b3; margin-top: 2rem; font-size: .85rem; }
+</style></head><body>
+<h1>🧾 LoopReceipt</h1>
+<p class="sub">Source: synthetic demo log (illustrative costs, not a real run) · generated locally · review redaction before sharing</p>
+<p>Policy would have stopped this run at step 5 (repeated_call_loop): web_search was called with identical arguments 4 times (policy allows 3).</p>
+<div class="cards">
+  <div class="card"><b>11</b>steps in log</div>
+  <div class="card"><b>$1.8900</b>recorded cost</div>
+  <div class="card"><b>43,800</b>recorded tokens</div>
+</div>
+
+        <section class="trip-card">
+          <h2>⛔ Would have stopped at step 5</h2>
+          <p><strong>repeated_call_loop</strong> — web_search was called with identical arguments 4 times (policy allows 3).</p>
+          <p>Cost recorded up to the trip: <strong>$0.7700</strong>.
+          The log then records 6 more steps costing
+          <strong>$1.1200</strong>. That is arithmetic
+          on this log, not a guaranteed saving.</p>
+        </section>
+<div class="row "><span class="step">1</span><span class="tool">plan</span><span class="bar"><i style="width:23%"></i></span><span class="cost">$0.0500</span><span class="args">{&quot;goal&quot;: &quot;compare vector databases&quot;}</span></div><div class="row "><span class="step">2</span><span class="tool">web_search</span><span class="bar"><i style="width:82%"></i></span><span class="cost">$0.1800</span><span class="args">{&quot;query&quot;: &quot;best vector database for a small RAG app&quot;}</span></div><div class="row "><span class="step">3</span><span class="tool">web_search</span><span class="bar"><i style="width:82%"></i></span><span class="cost">$0.1800</span><span class="args">{&quot;query&quot;: &quot;best vector database for a small RAG app&quot;}</span></div><div class="row "><span class="step">4</span><span class="tool">web_search</span><span class="bar"><i style="width:82%"></i></span><span class="cost">$0.1800</span><span class="args">{&quot;query&quot;: &quot;best vector database for a small RAG app&quot;}</span></div><div class="row trip"><span class="step">5</span><span class="tool">web_search</span><span class="bar"><i style="width:82%"></i></span><span class="cost">$0.1800</span><span class="args">{&quot;query&quot;: &quot;best vector database for a small RAG app&quot;}</span></div><div class="row after"><span class="step">6</span><span class="tool">web_search</span><span class="bar"><i style="width:82%"></i></span><span class="cost">$0.1800</span><span class="args">{&quot;query&quot;: &quot;best vector database for a small RAG app&quot;}</span></div><div class="row after"><span class="step">7</span><span class="tool">web_search</span><span class="bar"><i style="width:82%"></i></span><span class="cost">$0.1800</span><span class="args">{&quot;query&quot;: &quot;best vector database for a small RAG app&quot;}</span></div><div class="row after"><span class="step">8</span><span class="tool">web_search</span><span class="bar"><i style="width:82%"></i></span><span class="cost">$0.1800</span><span class="args">{&quot;query&quot;: &quot;best vector database for a small RAG app&quot;}</span></div><div class="row after"><span class="step">9</span><span class="tool">web_search</span><span class="bar"><i style="width:82%"></i></span><span class="cost">$0.1800</span><span class="args">{&quot;query&quot;: &quot;best vector database for a small RAG app&quot;}</span></div><div class="row after"><span class="step">10</span><span class="tool">web_search</span><span class="bar"><i style="width:82%"></i></span><span class="cost">$0.1800</span><span class="args">{&quot;query&quot;: &quot;best vector database for a small RAG app&quot;}</span></div><div class="row after"><span class="step">11</span><span class="tool">summarize</span><span class="bar"><i style="width:100%"></i></span><span class="cost">$0.2200</span><span class="args">{&quot;sources&quot;: 10}</span></div>
+<footer>LoopReceipt backtests a stop policy on a recorded log. It does not run
+your agent, call a model, or guarantee savings.</footer>
+</body></html>
